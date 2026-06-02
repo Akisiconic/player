@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player">
+    <div class="album-art">
+      <img id="album-img" src="" alt="Album Art" />
+      <div class="vinyl-overlay"></div>
+    </div>
+
+    <div class="track-info">
+      <p class="song-title" id="song-title">Loading...</p>
+      <p class="artist-name" id="artist-name">—</p>
+    </div>
+
+    <div class="progress-container">
+      <span class="time" id="current-time">0:00</span>
+      <div class="progress-bar" id="progress-bar">
+        <div class="progress-fill" id="progress-fill"></div>
+        <div class="progress-thumb" id="progress-thumb"></div>
+      </div>
+      <span class="time" id="total-time">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl-btn" id="prev-btn" title="Previous">
+        <svg viewBox="0 0 24 24"><polygon points="19,20 9,12 19,4"/><rect x="5" y="4" width="2" height="16"/></svg>
+      </button>
+      <button class="ctrl-btn play-btn" id="play-btn" title="Play/Pause">
+        <svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+        <svg class="icon-pause hidden" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+      </button>
+      <button class="ctrl-btn" id="next-btn" title="Next">
+        <svg viewBox="0 0 24 24"><polygon points="5,4 15,12 5,20"/><rect x="17" y="4" width="2" height="16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="player.js"></script>
+</body>
+</html>
